@@ -1,0 +1,6 @@
+name = "games"
+compatibility_date = "2026-12-01"
+routes = [{ pattern = "games.automagis.space", custom_domain = true }]   # Cloudflare creates the DNS record and certificate
+
+[assets]
+directory = "./public"
