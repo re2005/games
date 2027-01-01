@@ -10,7 +10,6 @@ One page with all our browser games: https://games.automagis.space
 | Saltline | own repo, https://saltline.automagis.space |
 | OffRoadWorld | `../block-city-drive`, https://race.automagis.space |
 | Block City Drive | `../block-city-drive`, https://block-city-drive.re2005.workers.dev |
-| Copper Gulch | `../super-off-road-cursor`, https://copper-gulch.automagis.space |
 
 ## Work on it
 
