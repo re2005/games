@@ -26,14 +26,15 @@ h3{font-size:clamp(24px,2.6vw,32px);margin:.55em 0 .2em}
 a{display:block;color:inherit;text-decoration:none}
 img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:12px;transition:transform .2s cubic-bezier(.3,1.8,.5,1)}
 .little img{border-radius:clamp(36px,6vw,80px)}
-li:first-child{grid-column:1/-1}
-li:first-child img{aspect-ratio:2/1;object-position:50% 30%}
-.bigger li:first-child img{object-position:50% 100%}
+/* with an odd number of games the first one fills a whole row */
+li:first-child:nth-last-child(odd){grid-column:1/-1}
+li:first-child:nth-last-child(odd) img{aspect-ratio:2/1;object-position:50% 30%}
+.bigger li:first-child:nth-last-child(odd) img{object-position:50% 100%}
 a:hover img{transform:scale(1.02)}
 a:active img{transform:scale(.97)}
 a:focus-visible{outline:none}
 a:focus-visible img{outline:6px solid var(--pink);outline-offset:5px}
-@media(max-width:600px){.games{grid-template-columns:minmax(0,1fr)}li:first-child img{aspect-ratio:16/10}}
+@media(max-width:600px){.games{grid-template-columns:minmax(0,1fr)}li:first-child:nth-last-child(odd) img{aspect-ratio:16/10}}
 @media(prefers-reduced-motion:reduce){img{transition:none}}
 </style>
 </head>
@@ -54,6 +55,7 @@ a:focus-visible img{outline:6px solid var(--pink);outline-offset:5px}
     <li><a href="https://saltline.automagis.space"><img src="/pictures/saltline.webp" alt="" width="960" height="600"><h3>Saltline</h3><p>Ride a BMX along the coast and land tricks for points.</p></a></li>
     <li><a href="https://race.automagis.space"><img src="/pictures/offroad.webp" alt="" width="960" height="600"><h3>OffRoadWorld</h3><p>Four laps on a dirt track. Race bots or friends online, up to 8 trucks.</p></a></li>
     <li><a href="https://block-city-drive.re2005.workers.dev"><img src="/pictures/block-city-drive.webp" alt="" width="960" height="600"><h3>Block City Drive</h3><p>Drive around a toy town or a famous circuit, alone or online.</p></a></li>
+    <li><a href="https://copper-gulch.automagis.space"><img src="/pictures/copper-gulch.webp" alt="" width="960" height="600"><h3>Copper Gulch</h3><p>Three quick laps with old-school pixel trucks. Up to 8 players, and you need a keyboard.</p></a></li>
   </ul>
 </section>
 </main>
